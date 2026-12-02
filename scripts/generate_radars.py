@@ -48,26 +48,29 @@ SECURITY_SKILLS = {
 }
 
 # Basado en bytes de código por lenguaje (gh api repos/.../languages) sumados en
-# todos tus repos públicos, con dos ajustes manuales:
-# - Python: Gmexpress-Backend reporta ~15MB de Python, pero ese repo tiene una
-#   carpeta venv/ commiteada (entorno virtual, no código tuyo) — descontado.
-#   El resto es real: manage.py, apps de Django, scripts de utilidades, más el
-#   Python de miksapropiedades.
-# - SQL: no hay archivos .sql trackeados por GitHub, pero sí trabajo real con
-#   bases de datos (MySQL en HomePass y Gmexpress-Backend) — se refleja bajo
-#   pero no en cero.
-# - Bash: la mayoría de tus "Shell" son scripts puntuales de despliegue, no
-#   desarrollo central.
-# - Kotlin: lenguaje principal de dos apps reales completas, HomePass
-#   (~95K bytes) y riego-iot-nodemcu (~21K bytes) — comparable a tu nivel de
-#   Python.
+# tus repos, con ajustes manuales. Re-revisado con los repos nuevos.
+# - Python (55): el más transversal — Herramientas-de-pentesting, miksapropiedades,
+#   fabrica-agentes y el Django de Gmexpress-Backend (descontada su carpeta venv/
+#   commiteada, que infla ~15MB que no son código tuyo).
+# - JavaScript (50): volumen alto y real en miksapropiedades (~200K), Gmexpress,
+#   pnkSecurity y el dashboard de la malla florasense. Subido de 45.
+# - Kotlin (55): tres apps reales — HomePass (~95K), savka-tv-launcher (Compose) y
+#   riego-iot-nodemcu. Subido de 50.
+# - C++ (40): firmware real — malla ESP-NOW de florasense-red-3-grupos (~39K) y
+#   riego-iot, más el proyecto grande discnativepro-cachyos. Subido de 30.
+# - Bash (30): más scripting que antes (darsr, scripts de pentesting, dotfiles),
+#   aunque sigue siendo utilidad, no desarrollo central. Subido de 25.
+# - SQL (30): aún sin .sql trackeado, pero trabajo real con MySQL (HomePass,
+#   Gmexpress, pnkSecurity) — bajo pero no en cero.
+# Nota: PHP (~140K entre HomePass/pnkSecurity/darsr) y TypeScript (shark2026,
+#   Gm-Express) ya tienen bytes de sobra para un eje propio — evaluar si reemplazan a SQL.
 # TODO(savka): siguen siendo una estimación — ajusta si no te representan.
 LANGUAGE_SKILLS = {
     "Python": 55,
-    "Kotlin": 50,
-    "Bash": 25,
-    "JavaScript": 45,
-    "C++": 30,
+    "Kotlin": 55,
+    "Bash": 30,
+    "JavaScript": 50,
+    "C++": 40,
     "SQL": 30,
 }
 
