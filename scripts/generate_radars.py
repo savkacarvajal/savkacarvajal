@@ -17,7 +17,11 @@ import math
 import os
 
 # Basado en la profundidad de evidencia real por repo, no en autoevaluación libre:
-# - Redes (60): labs de Cisco Packet Tracer + GNS3 con OSPF/VLAN/DHCP y defensa oral.
+# - Redes (70): labs de Cisco Packet Tracer + GNS3 con OSPF/VLAN/DHCP y defensa oral,
+#   MÁS evidencia nueva en GitHub: florasense-red-3-grupos (malla inalámbrica ESP-NOW
+#   multi-grupo con gestión de canal, cifrado por grupo y concentrador/gateway) + hub
+#   MQTT sobre TLS hacia AWS, los apuntes de redes en docker-apuntes y la migración de
+#   red on-premise->AWS de darsr-grupo13. Subido de 60 a 70 por esa evidencia extra.
 # - GRC (55): sgsi-novaretail, un SGSI completo basado en ISO/IEC 27001:2022.
 # - Cloud (45): AWS Gallery (despliegue + informe de arquitectura) y Firebase en
 #   varios proyectos (shark2026, riego-iot-nodemcu, HomePass).
@@ -31,7 +35,7 @@ import os
 # TODO(savka): siguen siendo una estimación — ajusta si no te representan.
 SECURITY_SKILLS = {
     "Pentesting": 25,
-    "Redes": 60,
+    "Redes": 70,
     "Hardening": 35,
     "GRC": 55,
     "Cloud": 45,
