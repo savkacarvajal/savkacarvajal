@@ -26,15 +26,19 @@ import os
 # - Cloud (45): AWS Gallery (despliegue + informe de arquitectura) y Firebase en
 #   varios proyectos (shark2026, riego-iot-nodemcu, HomePass).
 # - Hardening (35): lo mencionás como foco ACTUAL/en curso, no como algo ya asentado.
-# - Pentesting (25): solo el badge de Kali Linux y la ingeniería inversa de BLE
-#   (uLamp/Ambilight) — no hay un proyecto de pentesting formal en los repos.
+# - Pentesting (50): Herramientas-de-pentesting, repo estructurado por fases
+#   (reconocimiento -> escaneo -> explotación) con tooling real (nmap, gobuster,
+#   wfuzz, WPScan, crackmapexec, nuclei, arpspoof), scripts propios y un exploit de
+#   CVE (Apache CVE-2021-41773/42013 + detección/remediación); más pnkSecurity, una
+#   app deliberadamente vulnerable usada como objetivo de revisión de seguridad, y la
+#   ingeniería inversa BLE (uLamp/Ambilight). Subido de 25 a 50 por esa evidencia.
 # - IoT (45): riego-iot-nodemcu (NodeMCU + DHT22 + sensor de suelo, integrado a
 #   Firebase), HomePass (control de acceso IoT) y la ingeniería inversa BLE de
 #   uLamp/Ambilight — tres proyectos reales con hardware/firmware.
 # - Forense (10): sin evidencia en ningún repo.
 # TODO(savka): siguen siendo una estimación — ajusta si no te representan.
 SECURITY_SKILLS = {
-    "Pentesting": 25,
+    "Pentesting": 50,
     "Redes": 70,
     "Hardening": 35,
     "GRC": 55,

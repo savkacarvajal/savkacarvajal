@@ -11,8 +11,8 @@
 <line x1="250.0" y1="274.0" x2="152.3" y2="351.9" stroke="#3a1216" stroke-width="1"/>
 <line x1="250.0" y1="274.0" x2="128.1" y2="246.2" stroke="#3a1216" stroke-width="1"/>
 <line x1="250.0" y1="274.0" x2="195.8" y2="161.4" stroke="#3a1216" stroke-width="1"/>
-<polygon points="263.6,245.8 335.3,254.5 284.2,301.3 250.0,342.8 206.0,309.1 195.2,261.5 244.6,262.7" fill="#ff2a36" fill-opacity="0.22" stroke="#c1121f" stroke-width="2.5"/>
-<circle cx="263.6" cy="245.8" r="4" fill="#f2f2f2" stroke="#c1121f" stroke-width="1.5"/>
+<polygon points="277.1,217.7 335.3,254.5 284.2,301.3 250.0,342.8 206.0,309.1 195.2,261.5 244.6,262.7" fill="#ff2a36" fill-opacity="0.22" stroke="#c1121f" stroke-width="2.5"/>
+<circle cx="277.1" cy="217.7" r="4" fill="#f2f2f2" stroke="#c1121f" stroke-width="1.5"/>
 <circle cx="335.3" cy="254.5" r="4" fill="#f2f2f2" stroke="#c1121f" stroke-width="1.5"/>
 <circle cx="284.2" cy="301.3" r="4" fill="#f2f2f2" stroke="#c1121f" stroke-width="1.5"/>
 <circle cx="250.0" cy="342.8" r="4" fill="#f2f2f2" stroke="#c1121f" stroke-width="1.5"/>
